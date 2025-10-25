@@ -1,0 +1,48 @@
+# Build artifacts
+build/
+dist/
+*.tar.gz
+*.zip
+
+# Development files
+.git/
+.github/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Documentation
+docs/
+*.md
+!README.md
+
+# Test files
+*_test.go
+testdata/
+
+# CI/CD
+.travis.yml
+.gitlab-ci.yml
+
+# Local development
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.log
+
+# fly.io
+fly.toml
+.fly/
